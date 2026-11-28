@@ -1,25 +1,27 @@
 # Java Interview Practice
 
-A React + Vite coding-practice dashboard for the fixed 100-question Java interview bank.
+React + Vite dashboard for the fixed 100-question Java interview bank and 10 locked fingerprints.
 
-## Features
-- 100 numbered questions across the 10 locked fingerprints
-- Dashboard counters and fingerprint completion
+## Included
+- Dashboard totals: 100 questions, solved, unsolved, and saved attempts
+- Overall and fingerprint-wise progress
 - Search and status filters
-- Java editor with local draft autosave
-- Review notes, dated attempt history, and restore previous attempts
-- Mark solved / needs retry / save attempt
-- Responsive desktop and mobile layout
+- Question details, approach hints, and examples
+- Java solution editor with local autosave
+- Personal review notes
+- Save attempt / mark solved / needs retry
+- Timestamped attempt history and restore previous code
+- Responsive layout
 
-## Run
-Install Node.js 18+, then:
+## Run locally
+Node.js 18+:
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-## Current scope
-This version records self-review decisions; it does not yet compile or execute Java code. Question statements are practice prompts and can be expanded. Progress is stored in browser localStorage; no login or cloud database is configured.
+## Limitations
+This MVP uses self-review verdicts. It does not yet compile or execute Java or use a secure judge. Browser localStorage is used; no login, cloud sync, or database is configured. The question numbers and fingerprint assignment are fixed; statements/examples are currently starter prompts and require detailed completion.
 
-For an automatic judge, run untrusted Java in an isolated sandbox with networking disabled and CPU, memory, and time limits.
+For a future automatic judge, use an isolated execution sandbox with network disabled and strict CPU, memory, and timeout limits.
